@@ -1,0 +1,8 @@
+Added book with ID 4
+Added user with ID 4
+Borrowed successfully.
+Users:
+User ID: 1, Name: Al-Amin, Borrowed books: None
+User ID: 2, Name: Leila, Borrowed books: None
+User ID: 3, Name: Mohammed, Borrowed books: None
+User ID: 4, Name: Tester, Borrowed books: 4

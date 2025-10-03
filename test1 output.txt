@@ -1,0 +1,14 @@
+=== Running automated tests ===
+Test1 - searchByAuthor('Gitau') found 0 (expected 1)
+Test2 - borrowBook(user=1,book=3): OK
+Test3 - borrowBook(user=2,book=3) should fail: Expected fail: Book already borrowed.
+Test4 - returnBook(user=2,book=3) should fail: Expected fail: This user did not borrow the specified book.
+Test5 - returnBook(user=1,book=3): OK
+Borrow attempt book 6: OK
+Borrow attempt book 7: OK
+Borrow attempt book 8: OK
+Borrow attempt book 9: FAIL: Book not found.
+Borrow attempt book 10: FAIL: Book not found.
+Test6 - borrow beyond limit (should fail): Expected fail: Book not found.
+=== Tests finished ===
+
